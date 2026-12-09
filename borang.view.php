@@ -11,7 +11,6 @@
     <div class="row justify-content-center">
         <div class="col-md-8 bg-white p-4 border rounded shadow-sm">
 
-            <!-- Kanan Atas: Hanya 3 Butang (Session, Cookies & MySQL) -->
             <div class="text-end mb-3">
                 <a href="index.php?view=session" class="btn btn-outline-primary btn-sm">Session</a>
                 <a href="index.php?view=cookies" class="btn btn-outline-primary btn-sm">Cookies</a>
@@ -70,7 +69,7 @@
                     <?php endif; ?>
                 </div>
 
-                <!-- Akhir Sekali: Button Submit Sahaja -->
+                <!--Button Submit-->
                 <div class="mt-4">
                     <button type="submit" class="btn btn-primary">Submit</button>
                 </div>
