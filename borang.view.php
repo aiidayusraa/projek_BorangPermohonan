@@ -26,46 +26,46 @@
 
                 <!-- 1. Nama -->
                 <div class="mb-3 form-group">
-                    <label class="form-label">Nama <font color="red" >*</font></label>
+                    <label class="form-label">Nama <span class="text-danger">*</span></label>
                     <input type="text" name="nama" class="form-control" value="<?= htmlspecialchars($data['nama'] ?? '') ?>">
                     <?php if (!empty($errors['nama'])): ?>
-                        <div class=" small mt-1"><font color="red"><?= $errors['nama'] ?></font></div>
+                        <div class="text-danger small mt-1"><?= $errors['nama'] ?></div>
                     <?php endif; ?>
                 </div>
 
                 <!-- 2. Kelas -->
                 <div class="mb-3 form-group">
-                    <label class="form-label">Kelas <font color="red" >*</font></label>
+                    <label class="form-label">Kelas <span class="text-danger">*</span></label>
                     <input type="text" name="kelas" class="form-control" value="<?= htmlspecialchars($data['kelas'] ?? '') ?>">
                     <?php if (!empty($errors['kelas'])): ?>
-                        <div class=" small mt-1"><font color="red"><?= $errors['kelas'] ?></font></div>
+                        <div class="text-danger small mt-1"><?= $errors['kelas'] ?></div>
                     <?php endif; ?>
                 </div>
 
                 <!-- 3. No. Matrik -->
                 <div class="mb-3 form-group">
-                    <label class="form-label">No. Matrik <font color="red" >*</font></label>
+                    <label class="form-label">No. Matrik <span class="text-danger">*</span></label>
                     <input type="text" name="no_matrik" class="form-control" value="<?= htmlspecialchars($data['no_matrik'] ?? '') ?>">
                     <?php if (!empty($errors['no_matrik'])): ?>
-                        <div class=" small mt-1"><font color="red"><?= $errors['no_matrik'] ?></font></div>
+                        <div class="text-danger small mt-1"><?= $errors['no_matrik'] ?></div>
                     <?php endif; ?>
                 </div>
 
                 <!-- 4. Subjek -->
                 <div class="mb-3 form-group">
-                    <label class="form-label">Subjek <font color="red" >*</font></label>
+                    <label class="form-label">Subjek <span class="text-danger">*</span></label>
                     <input type="text" name="subjek" class="form-control" value="<?= htmlspecialchars($data['subjek'] ?? '') ?>">
                     <?php if (!empty($errors['subjek'])): ?>
-                        <div class=" small mt-1"><font color="red"><?= $errors['subjek'] ?></font></div>
+                        <div class="text-danger small mt-1"><?= $errors['subjek'] ?></div>
                     <?php endif; ?>
                 </div>
 
                 <!-- 5. Alasan -->
                 <div class="mb-3 form-group">
-                    <label class="form-label">Alasan <font color="red" >*</font></label>
+                    <label class="form-label">Alasan <span class="text-danger">*</span></label>
                     <textarea name="alasan" class="form-control" rows="3"><?= htmlspecialchars($data['alasan'] ?? '') ?></textarea>
                     <?php if (!empty($errors['alasan'])): ?>
-                        <div class=" small mt-1"><font color="red"><?= $errors['alasan'] ?></font></div>
+                        <div class="text-danger small mt-1"><?= $errors['alasan'] ?></div>
                     <?php endif; ?>
                 </div>
 
